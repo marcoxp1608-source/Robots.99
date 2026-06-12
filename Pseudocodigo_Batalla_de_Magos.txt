@@ -1,0 +1,59 @@
+Proceso BatallaDeMagos
+
+    Definir nombre1, nombre2 Como Cadena
+    Definir vida1, vida2, poder1, poder2 Como Entero
+    Definir magia1, magia2, dano1, dano2 Como Real
+
+    Escribir "===== BATALLA DE MAGOS ====="
+
+    // Mago 1
+    Escribir "Nombre del Mago 1:"
+    Leer nombre1
+
+    Escribir "Vida:"
+    Leer vida1
+
+    Escribir "Poder:"
+    Leer poder1
+
+    Escribir "Nivel de magia:"
+    Leer magia1
+
+    // Mago 2
+    Escribir "Nombre del Mago 2:"
+    Leer nombre2
+
+    Escribir "Vida:"
+    Leer vida2
+
+    Escribir "Poder:"
+    Leer poder2
+
+    Escribir "Nivel de magia:"
+    Leer magia2
+
+    // Calcular daño
+    dano1 <- poder1 + (magia1 * 2)
+    dano2 <- poder2 + (magia2 * 2)
+
+    // Aplicar daño
+    vida1 <- vida1 - dano2
+    vida2 <- vida2 - dano1
+
+    Escribir ""
+    Escribir "===== RESULTADOS ====="
+    Escribir nombre1, " tiene ", vida1, " puntos de vida."
+    Escribir nombre2, " tiene ", vida2, " puntos de vida."
+
+    // Determinar ganador
+    Si vida1 > vida2 Entonces
+        Escribir "GANADOR: ", nombre1
+    SiNo
+        Si vida2 > vida1 Entonces
+            Escribir "GANADOR: ", nombre2
+        SiNo
+            Escribir "EMPATE"
+        FinSi
+    FinSi
+
+FinProceso
